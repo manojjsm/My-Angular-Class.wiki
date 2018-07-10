@@ -4,10 +4,15 @@
 
 **Commends**
 npm install -g json-server
+
 json-server BloodBank.json --watch
+
 npm install -g typescript
+
 tsc --init
+
 npm install -g @angular/cli
+
 ng new "BloodBank"
 
 **Other**
