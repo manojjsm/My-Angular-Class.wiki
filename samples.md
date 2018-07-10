@@ -3,6 +3,7 @@
 [smaple code1](https://codesandbox.io/s/j3y8jzq7nw)
 
 **Commends**
+
 npm install -g json-server
 
 json-server BloodBank.json --watch
