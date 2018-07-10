@@ -17,6 +17,11 @@ npm install -g @angular/cli
 ng new "BloodBank"
 
 ng serve -o
+
+**Extension for VC**
+
+Angular Language Service
+
 **Other**
 
 [sample 2.x](https://github.com/vatsank/NgTelecom)
