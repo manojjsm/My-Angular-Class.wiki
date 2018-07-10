@@ -5,6 +5,7 @@ Welcome to the My-Angular-Class wiki!
 
 [angular](https://drive.google.com/file/d/0B3-hXpAty6LnU1JGN3AycU5KQ1k/view)
 
+[angular 2nd ppt](https://drive.google.com/file/d/1w8Hd-ZBjBxrzskaKrC1-LYLJH84VefKX/view)
 [es6](http://bit.ly/vatsank_ests)
 
 [js1 ](http://bit.ly/JS01_vatsan)
