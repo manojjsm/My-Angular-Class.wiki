@@ -1,7 +1,10 @@
 Welcome to the My-Angular-Class wiki!
+[trainer GITHUB](https://github.com/vatsank?tab=repositories)
+
 [node](https://drive.google.com/file/d/1S292wosYximK0TrcX8joDDU5GEIXGvmH/view)
 
 [angular](https://drive.google.com/file/d/0B3-hXpAty6LnU1JGN3AycU5KQ1k/view)
 
 [es6](http://bit.ly/vatsank_ests)
+
 [js1 ](http://bit.ly/JS01_vatsan)
