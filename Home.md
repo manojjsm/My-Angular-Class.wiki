@@ -1,4 +1,7 @@
 Welcome to the My-Angular-Class wiki!
+[https://codecraft.tv/](https://codecraft.tv/)
+
+[https://www.tektutorialshub.com](https://www.tektutorialshub.com/angular-2-tutorial/)
 
 [trainer GITHUB](https://github.com/vatsank?tab=repositories)
 
