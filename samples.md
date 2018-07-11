@@ -27,3 +27,7 @@ Angular 2 TypeScript Emmet
 **Other**
 
 [sample 2.x](https://github.com/vatsank/NgTelecom)
+
+**exten**
+
+[https://augury.angular.io/](https://augury.angular.io/)
