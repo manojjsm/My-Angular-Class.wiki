@@ -14,3 +14,5 @@ Welcome to the My-Angular-Class wiki!
 [es6](http://bit.ly/vatsank_ests)
 
 [js1 ](http://bit.ly/JS01_vatsan)
+
+[https://augury.angular.io/](https://augury.angular.io/)
